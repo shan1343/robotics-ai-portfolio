@@ -6,6 +6,19 @@
 
 이 과제에서 제가 맡은 일은 로봇이 보고 있는 물체 상태와 MoveIt 2의 Planning Scene을 맞추는 것이었습니다. 작업대와 부품의 충돌 객체, 그리퍼의 부착·해제 상태를 잇다 보니 부착 명령이 빠지는 문제, IK 플러그인이 올라오지 않는 문제, 로봇이 움직이면 책상도 같이 움직이는 좌표계 문제를 만났습니다. 고친 과정과 시험 내용은 5~6월 개발일지에 적어 두었습니다.
 
+팀 전체 작업과 대회 사진은 [팀 쇼케이스 저장소](https://github.com/sesepark/ai-worker-humanoid-challenge)에 있습니다.
+
+<table>
+<tr>
+<td width="57%"><img src="images/ai-worker/competition-floor.jpg" alt="2026 휴머노이드 챌린지 경기장"></td>
+<td width="43%"><img src="images/ai-worker/leader-arm.jpg" alt="리더 암을 멘 조작자"></td>
+</tr>
+<tr>
+<td><sub>2026 휴머노이드 챌린지 경기장. 사람 얼굴은 흐림 처리했습니다.</sub></td>
+<td><sub>리더 암을 메고 AI Worker를 원격 조작하는 팀원</sub></td>
+</tr>
+</table>
+
 ## 작업 흐름
 
 ```mermaid

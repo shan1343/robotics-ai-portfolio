@@ -1,18 +1,17 @@
 # 안상현 · Sanghyun An
 
-서울대학교 기계공학부 3학년이고, 로봇 학습을 공부하고 있습니다.
+서울대학교 기계공학부 3학년이고, 로봇 학습과 AI 에이전트를 공부하고 있습니다.
 로봇 동아리 SHAPE에서 휴머노이드 연구와 로봇 교육을 하고, 행사팀장을 맡고 있습니다.
-여러 AI와 함께 일하는 도구도 만들어 씁니다.
+코딩 에이전트 여러 개와 함께 일하면서 필요한 도구를 직접 만들어 씁니다.
 
 [GitHub](https://github.com/shan1343) / [활동 기록](experience.md) / [프로젝트 문서](projects) / [공개 코드](#이-저장소에-있는-것)
 
 ## 소식
 
 - [2026.11] [스마트폰 휴머노이드 원격조작](https://github.com/sesepark/smartphone-g1-teleop) 논문을 KRoC 2027에 제1저자로 제출
-- [2026.11] 웨이비나에서 AI 모델 개발 업무 시작
 - [2026.11] 휴머노이드 센터 개소식 준비 책임을 맡음
 - [2026.11] [로봇팔 강화학습 실험](https://github.com/shan1343/shape-so101-robot-learning-course/blob/main/materials/reach.md)을 SHAPE 실습 자료로 정리
-- [2026.11] AX 해커톤에서 계약 검토 체험 화면 제작
+- [2026.11] 삼일PwC가 출제한 [AX인재전쟁 온라인](projects/ax-hackathon.md)에 참가해 계약 갱신 업무 앱 제작
 - [2026.11] AI 에이전트 현황판 [Herdr Board](https://github.com/shan1343/herdr-board) 제작
 - [2026.10] 서울대 개교 80주년 발전재단 행사의 로봇 시연 준비
 - [2026.10] [G1 행사 실행기](projects/g1-event-runtime.md) 제작
@@ -25,7 +24,7 @@
 - [2026.09] [Personal AI](https://personal-ai-os-dev.vercel.app/) 개발 시작
 - [2026.08] SNU × OpenAI AI Summer Camp 해커톤에서 [Discord 팀 업무 도구](https://github.com/shan1343/discord-goal-referee) 제작
 - [2026.07] SHAPE 교육팀 실습 조교 (강화학습·모방학습)
-- [2026.05] SHAPE Humanoid Challenge에서 [AI Worker 조작 통합](projects/robotics-integration.md)
+- [2026.05] SHAPE Humanoid Challenge에서 [AI Worker 조작 통합](https://github.com/sesepark/ai-worker-humanoid-challenge)
 - [2026.03] SHAPE에서 [G1 보행 강화학습](projects/g1.md)
 - [2026.01] 군 복무를 마치고 복학
 - [2025] 군 복무 중 원격수업으로 학업을 이어 감
@@ -54,7 +53,7 @@
 - **[스마트폰 휴머노이드 원격조작](https://github.com/sesepark/smartphone-g1-teleop)** · 2026.11<br>
   양손에 든 스마트폰과 허리에 찬 스마트폰으로 실제 G1 휴머노이드의 양팔을 움직이는 팀 연구입니다.
   한국로봇종합학술대회(KRoC 2027)에 제1저자로 논문을 제출했습니다.
-- **[Humanoid Challenge · AI Worker](projects/robotics-integration.md)** · 2026.05–06<br>
+- **[Humanoid Challenge · AI Worker](https://github.com/sesepark/ai-worker-humanoid-challenge)** · 2026.05–06 · [개발 기록](projects/robotics-integration.md)<br>
   양팔 로봇 AI Worker로 물체를 집어 옮기는 SHAPE 팀 과제입니다.
   그리퍼가 쥔 물체와 경로계획기가 기억하는 물체를 맞추는 일을 맡았고, 팀원들과 실물로 파지와 운반을 시험했습니다.
 - **[IDC RoboCon 2023](projects/idc2023.md)** · 2023.08<br>
@@ -78,27 +77,25 @@
 
 로봇 작업에는 Isaac Lab, RSL-RL, MuJoCo, ROS 2, MoveIt 2, LeRobot, Python을 써 왔습니다.
 
-## AI 도구
+## AI 에이전트와 도구
 
-- **[Personal AI](https://personal-ai-os-dev.vercel.app/)** · 2026.09–현재 · [개발 기록](projects/personal-ai.md) · [Codex로 개발한 과정](projects/agentic-development.md)<br>
-  ChatGPT와 코딩 에이전트에 내 작업 방식과 기록을 심어 주는 지침·문서 세트와, 그 세트를 받아서 최신으로 유지하는 웹입니다.
-  여러 AI를 매일 쓰면서 쌓인 지침과 기록 방식을 한 세트로 묶어, 새 대화나 다른 기기에서도 같은 방식으로 일하게 만들었습니다.
+코딩 에이전트를 매일 쓰면서 불편했던 점을 작은 도구로 만들어 씁니다.
+
+- **[Personal AI](https://personal-ai-os-dev.vercel.app/)** · 2026.09–현재<br>
+  새 대화나 다른 기기에서도 AI가 내 작업 방식과 기록을 이어 받게 하는 지침 세트와 웹입니다.
 - **[Herdr Board](https://github.com/shan1343/herdr-board)** · 2026.11<br>
-  여러 AI 에이전트를 함께 운영할 때 누가 무슨 일을 하고 있는지 한눈에 보여 주는 터미널 현황판입니다.
-  모델을 부르지 않고 로컬 기록만 읽어서 화면을 채웁니다.
+  여러 AI 에이전트가 지금 무슨 일을 하는지 터미널 한 화면에 보여 주는 현황판입니다.
 - **[Discord 팀 업무 도구](https://github.com/shan1343/discord-goal-referee)** · 2026.08<br>
-  팀 Discord 대화를 지켜보다가 누가 어떤 일을 맡겠다고 했는지 찾아 할 일로 정리해 주는 도구입니다.
-  SNU × OpenAI AI Summer Camp 하루 해커톤에서 팀원들이 따로 만든 봇·저장·웹을 하나로 묶었습니다.
+  팀 Discord 대화에서 누가 무엇을 맡았는지 찾아 할 일로 정리해 주는 봇으로, SNU × OpenAI AI Summer Camp 해커톤에서 만들었습니다.
 - **스킬 라이브러리** · 2026 · 공개 준비 중<br>
-  코딩 에이전트가 반복 작업을 같은 방식으로 하도록 만든 한국어 스킬 모음과, 필요한 스킬을 찾아 호출문을 복사하는 안내서입니다.
-  실제로 쓰면서 효과가 있었던 작업 방식만 골라 팩으로 정리했습니다.
-- **[Academic Loop](code/personal-ai/academic-loop/README.md)** · 2026.09–10<br>
-  예습, 복습, 과제, 시험 준비를 돕는 학업용 Skill 묶음입니다. Personal AI를 만들면서 수업 공부에 직접 썼습니다.
-- **AX 해커톤 · 계약 검토 체험** · 2026.11 · 비공개<br>
-  비전문가가 계약 검토 상황을 단계별로 따라가며 판단해 볼 수 있게 만든 체험형 화면입니다.
+  코딩 에이전트가 반복 작업을 같은 방식으로 하도록 모은 한국어 스킬 묶음입니다.
+- **[Academic Loop](code/personal-ai/academic-loop)** · 2026.09–10<br>
+  예습, 복습, 과제, 시험 준비에 직접 쓰는 학업용 스킬 묶음입니다.
 - **[SHAPE × OpenAI 발표 저장소](https://github.com/shan1343/shape-openai-showcase)** · 2026.12<br>
-  SHAPE가 AI로 수업 준비와 장비 예약 방식을 바꾼 사례를 OpenAI 발표용으로 모으는 팀 저장소입니다.
-  동아리 일에 AI를 적극 활용해 반복 업무를 자동화하려고 노력하고 있습니다.
+  SHAPE가 수업 준비와 장비 예약에 AI를 쓴 사례를 모으는 팀 저장소입니다.
+- **[AX인재전쟁 온라인 · 삼일PwC 출제 회차](projects/ax-hackathon.md)** · 2026.11 · 저장소 비공개<br>
+  조코딩AX파트너스가 삼일PwC 채용과 연계해 연 AI 대회에 개인으로 참가했습니다.
+  삼일PwC가 낸 인플루언서 전속계약 갱신 과제를 골라, 계약 갱신과 캠페인 확대 기안을 따로 결재·통보·인계하도록 돕는 업무 앱을 만들었습니다.
 
 ## 교육·멘토링
 
@@ -143,7 +140,7 @@
 
 | 폴더 | 내용 |
 |---|---|
-| [`projects/`](projects) | 프로젝트별 맡은 일, 기술 구조, 시행착오 |
+| [`projects/`](projects) | 활동별 맡은 일, 현장 사진, 기술 기록 |
 | [`code/personal-ai/`](code/personal-ai) | Skill 패키지, 조사 후보 정리 코드, PowerShell 함수 |
 | [`code/robotics/`](code/robotics) | Humanoid Challenge 환경·인터페이스 작업 설명 |
 | [`evidence/`](evidence) | G1 설정 발췌, 개인정보를 뺀 학업 기록 예시 |
