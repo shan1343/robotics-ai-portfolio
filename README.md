@@ -81,21 +81,14 @@
 
 코딩 에이전트를 매일 쓰면서 불편했던 점을 작은 도구로 만들어 씁니다.
 
-- **[Personal AI](https://personal-ai-os-dev.vercel.app/)** · 2026.09–현재<br>
-  새 대화나 다른 기기에서도 AI가 내 작업 방식과 기록을 이어 받게 하는 지침 세트와 웹입니다.
-- **[Herdr Board](https://github.com/shan1343/herdr-board)** · 2026.11<br>
-  여러 AI 에이전트가 지금 무슨 일을 하는지 터미널 한 화면에 보여 주는 현황판입니다.
-- **[Discord 팀 업무 도구](https://github.com/shan1343/discord-goal-referee)** · 2026.08<br>
-  팀 Discord 대화에서 누가 무엇을 맡았는지 찾아 할 일로 정리해 주는 봇으로, SNU × OpenAI AI Summer Camp 해커톤에서 만들었습니다.
-- **스킬 라이브러리** · 2026 · 공개 준비 중<br>
-  코딩 에이전트가 반복 작업을 같은 방식으로 하도록 모은 한국어 스킬 묶음입니다.
-- **[Academic Loop](code/personal-ai/academic-loop)** · 2026.09–10<br>
-  예습, 복습, 과제, 시험 준비에 직접 쓰는 학업용 스킬 묶음입니다.
-- **[SHAPE × OpenAI 발표 저장소](https://github.com/shan1343/shape-openai-showcase)** · 2026.12<br>
-  SHAPE가 수업 준비와 장비 예약에 AI를 쓴 사례를 모으는 팀 저장소입니다.
-- **[AX인재전쟁 온라인 · 삼일PwC 출제 회차](projects/ax-hackathon.md)** · 2026.11 · 저장소 비공개<br>
-  조코딩AX파트너스가 삼일PwC 채용과 연계해 연 AI 대회에 개인으로 참가했습니다.
-  삼일PwC가 낸 인플루언서 전속계약 갱신 과제를 골라, 계약 갱신과 캠페인 확대 기안을 따로 결재·통보·인계하도록 돕는 업무 앱을 만들었습니다.
+- **[Herdr Board](https://github.com/shan1343/herdr-board)** · 2026.11 · 클라우드와 여러 기기에서 AI 에이전트 여러 개를 동시에 돌릴 때 누가 무엇을 하고 있는지 한 화면에 보여 주는 현황판입니다.
+- **[Personal AI](https://personal-ai-os-dev.vercel.app/)** · 2026.09–현재 · 대화가 바뀌면 맥락이 사라지는 일반 요금제 클라우드 채팅의 한계를 넘기 위한 지침·문서 세트와, 그 세트를 최신으로 유지하는 웹입니다.
+- **[스킬 라이브러리](https://github.com/shan1343/codex-skill-library)** · 2026 · 코딩 에이전트가 반복 작업을 같은 방식으로 하도록 모은 한국어 스킬과, 필요한 스킬을 찾아 호출문을 복사하는 [안내서](https://shan1343.github.io/codex-skill-library/)입니다.
+- **[Academic Loop](code/personal-ai/academic-loop)** · 2026.09–10 · 예습, 복습, 과제, 시험 준비에 직접 쓰는 학업용 스킬 묶음입니다.
+- **[AX인재전쟁 온라인 · 삼일PwC 출제 회차](projects/ax-hackathon.md)** · 2026.11 · 저장소 비공개 · 조코딩AX파트너스가 삼일PwC 채용과 연계해 연 AI 대회에 개인으로 참가해, 인플루언서 전속계약 갱신과 캠페인 확대 기안을 따로 결재·통보·인계하도록 돕는 업무 앱을 만들었습니다.
+- **[Discord 팀 업무 도구](https://github.com/shan1343/discord-goal-referee)** · 2026.08 · [웹 데모](https://shan1343.github.io/discord-goal-referee/) · SNU × OpenAI AI Summer Camp 해커톤에서 팀 대화 속 담당 발언을 할 일로 정리하는 봇을 만들었습니다.
+- 제작 중
+  - **[SHAPE × OpenAI 발표 저장소](https://github.com/shan1343/shape-openai-showcase)** · 2026.12 · SHAPE가 수업 준비와 장비 예약에 AI를 쓴 사례를 모으는 팀 저장소입니다.
 
 ## 교육·멘토링
 

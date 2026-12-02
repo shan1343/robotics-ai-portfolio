@@ -14,12 +14,12 @@
 
 <table>
 <tr>
-<td width="50%"><img src="images/robocon/final-rescue-robot.jpg" alt="완성한 Rescue Robot"></td>
-<td width="50%"><img src="images/robocon/final-transport-robot.jpg" alt="완성한 Transport Robot"></td>
+<td width="50%"><img src="images/robocon/rescue-robot.jpg" alt="완성한 Rescue Robot"></td>
+<td width="50%"><img src="images/robocon/transport-robot.jpg" alt="완성한 Transport Robot"></td>
 </tr>
 <tr>
-<td><sub>대회에 나간 Rescue Robot. 팔로 물체를 집어 양쪽 버킷에 담습니다.</sub></td>
-<td><sub>대회에 나간 Transport Robot. 경사판으로 물체를 받아 목적지로 옮깁니다.</sub></td>
+<td><sub>완성한 Rescue Robot. 뒤쪽 모터의 힘을 빨간 기어로 팔에 전달합니다.</sub></td>
+<td><sub>완성한 Transport Robot. 바깥 틀 안에 작은 이동 로봇이 들어갑니다.</sub></td>
 </tr>
 <tr>
 <td colspan="2"><img src="images/robocon/1109-arm-pvc.jpg" alt="11월 9일 팔을 PVC로 바꾼 Rescue Robot"></td>
@@ -39,9 +39,15 @@
 <tr>
 <td colspan="2"><sub>11월 17일, 버킷을 키우고 앞바퀴를 작고 얇게 바꾼 모습</sub></td>
 </tr>
+<tr>
+<td colspan="2" align="center"><img src="images/robocon/engineering-design-award.jpg" alt="공학상 상장" width="35%"></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><sub>11월 25일 팀으로 받은 공학상 상장. 학번과 직인은 가렸습니다.</sub></td>
+</tr>
 </table>
 
-사진은 모두 개인 최종보고서에 실은 것입니다.
+날짜가 적힌 사진은 개인 최종보고서에 실은 것이고, 완성한 두 로봇 사진은 대회 뒤 팀원들과 주고받은 것입니다.
 
 ## 관련 링크
 
