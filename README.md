@@ -21,7 +21,7 @@
 
 - [2026.09] SHAPE 행사팀장
 - [2026.09] 서울대학교 AI 활용 공모전 활용상 (9월, 10월)
-- [2026.09] [Personal AI](https://personal-ai-os-dev.vercel.app/) 개발 시작
+- [2026.09] [Personal AI](https://personal-ai-os-virid-five.vercel.app/) 개발 시작
 - [2026.08] SNU × OpenAI AI Summer Camp 해커톤에서 [Discord 팀 업무 도구](https://github.com/shan1343/discord-goal-referee) 제작
 - [2026.07] SHAPE 교육팀 실습 조교 (강화학습·모방학습)
 - [2026.05] SHAPE Humanoid Challenge에서 [AI Worker 조작 통합](https://github.com/sesepark/ai-worker-humanoid-challenge)
@@ -82,7 +82,7 @@
 코딩 에이전트를 매일 쓰면서 불편했던 점을 작은 도구로 만들어 씁니다.
 
 - **[Herdr Board](https://github.com/shan1343/herdr-board)** · 2026.11 · 여러 기기에서 AI 에이전트를 동시에 돌릴 때 누가 무엇을 하고 있는지 한 화면에 보여 주는 터미널 현황판입니다.
-- **[Personal AI](https://personal-ai-os-dev.vercel.app/)** · 2026.09–현재 · ChatGPT와 코딩 에이전트에 제 작업 방식과 기록을 심어 주는 지침·문서 세트와, 그 세트를 받아서 최신으로 유지하는 웹입니다.
+- **[Personal AI](https://personal-ai-os-virid-five.vercel.app/)** · 2026.09–현재 · ChatGPT와 코딩 에이전트에 제 작업 방식과 기록을 심어 주는 지침·문서 세트와, 그 세트를 받아서 최신으로 유지하는 웹입니다.
 - **[스킬 라이브러리](https://github.com/shan1343/codex-skill-library)** · 2026 · 코딩 에이전트가 반복 작업을 같은 방식으로 하도록 모은 한국어 스킬과, 필요한 스킬을 찾아 호출문을 복사하는 [안내서](https://shan1343.github.io/codex-skill-library/)입니다.
 - **[Academic Loop](code/personal-ai/academic-loop)** · 2026.09–10 · 예습, 복습, 과제, 시험 준비에 직접 쓰는 학업용 스킬 묶음입니다.
 - **[AX인재전쟁 온라인 (삼일PwC 출제)](projects/ax-hackathon.md)** · 2026.11 · 저장소 비공개 · 조코딩AX파트너스가 삼일PwC 채용과 연계해 연 AI 대회에 개인으로 참가해, 인플루언서 전속계약 갱신과 캠페인 확대 기안을 따로 결재·통보·인계하도록 돕는 업무 앱을 만들었습니다.
