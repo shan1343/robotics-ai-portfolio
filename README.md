@@ -73,7 +73,9 @@
   시뮬레이션에서 돌려 봤고, 실물 시험은 아직 하지 않았습니다.
 - **[G1 보행 강화학습](projects/g1.md)** · 2026.03–04<br>
   지지장치에 매단 G1을 직접 조작해 보고, 시뮬레이션에서 걷는 법을 학습시켰습니다.
-  로봇이 발을 이상하게 높이 드는 모습을 보고 보상을 다시 설계했습니다.
+  로봇이 발을 이상하게 높이 드는 모습을 보고 보상을 다시 설계했습니다.<br>
+  <img src="projects/images/g1/rl-walk-parallel.gif" alt="Isaac Lab에서 여러 G1이 동시에 걷는 보행 학습 화면" width="360"><br>
+  <sub>4월 Isaac Lab에서 G1 여러 대를 한꺼번에 걷게 한 보행 학습 화면입니다.</sub>
 
 로봇 작업에는 Isaac Lab, RSL-RL, MuJoCo, ROS 2, MoveIt 2, LeRobot, Python을 써 왔습니다.
 
