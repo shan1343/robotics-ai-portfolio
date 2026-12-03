@@ -19,7 +19,7 @@
 
 ## 소식
 
-- [2026.11] [스마트폰 휴머노이드 원격조작](https://github.com/sesepark/smartphone-g1-teleop) 논문을 KRoC 2027에 제1저자로 제출
+- [2026.11] [스마트폰 휴머노이드 원격조작](https://github.com/sesepark/smartphone-g1-teleop) 논문을 KRoC 2027에 제1저자로 제출 ([연구 기록](projects/smartphone-teleop.md))
 - [2026.11] 휴머노이드 센터 개소식 준비 책임을 맡음
 - [2026.11] [로봇팔 강화학습 실험](https://github.com/shan1343/shape-so101-robot-learning-course/blob/main/materials/reach.md)을 SHAPE 실습 자료로 정리
 - [2026.11] 삼일PwC가 출제한 [AX인재전쟁 온라인](projects/ax-hackathon.md)에 참가해 계약 갱신 업무 앱 제작
@@ -98,7 +98,7 @@
 - **[Personal AI](https://personal-ai-os-virid-five.vercel.app/)** · 2026.09–현재 · ChatGPT와 코딩 에이전트에 제 작업 방식과 기록을 심어 주는 지침·문서 세트와, 그 세트를 받아서 최신으로 유지하는 웹입니다.
 - **[스킬 라이브러리](https://github.com/shan1343/codex-skill-library)** · 2026 · 코딩 에이전트가 반복 작업을 같은 방식으로 하도록 모은 한국어 스킬과, 필요한 스킬을 찾아 호출문을 복사하는 [안내서](https://shan1343.github.io/codex-skill-library/)입니다.
 - **[Academic Loop](code/personal-ai/academic-loop)** · 2026.09–10 · 예습, 복습, 과제, 시험 준비에 직접 쓰는 학업용 스킬 묶음입니다.
-- **[AX인재전쟁 온라인 (삼일PwC 출제)](projects/ax-hackathon.md)** · 2026.11 · 저장소 비공개 · 조코딩AX파트너스가 삼일PwC 채용과 연계해 연 AI 대회에 개인으로 참가해, 인플루언서 전속계약 갱신과 캠페인 확대 기안을 따로 결재·통보·인계하도록 돕는 업무 앱을 만들었습니다.
+- **[AX인재전쟁 온라인 (삼일PwC 출제)](projects/ax-hackathon.md)** · 2026.11 · 저장소 비공개 · 조코딩AX파트너스가 삼일PwC 채용과 연계해 연 AI 대회에 개인으로 참가해, 인플루언서 전속계약 미갱신 통보와 홍보비 결재 뒤에 남는 일을 부서별로 넘겨 보는 웹 앱을 만들었습니다.
 - **[Discord 팀 업무 도구](https://github.com/shan1343/discord-goal-referee)** · 2026.08 · [웹 데모](https://shan1343.github.io/discord-goal-referee/) · SNU × OpenAI AI Summer Camp 해커톤에서 팀 대화 속 담당 발언을 할 일로 정리하는 봇을 만들었습니다.
 - **[SHAPE × OpenAI 발표 저장소](https://github.com/shan1343/shape-openai-showcase)** · 2026.12 · 제작 중 · SHAPE가 수업 준비와 장비 예약에 AI를 쓴 사례를 모으는 팀 저장소입니다.
 
