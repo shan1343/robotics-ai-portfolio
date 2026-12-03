@@ -6,6 +6,17 @@
 
 [GitHub](https://github.com/shan1343) / [활동 기록](experience.md) / [프로젝트 문서](projects) / [공개 코드](#이-저장소에-있는-것)
 
+<table>
+<tr>
+<td width="50%"><a href="projects/g1-event-runtime.md"><img src="projects/images/g1/event-walk-to-gangnam.gif" alt="MuJoCo에서 G1이 제자리 보행을 멈추고 강남스타일 춤을 시작하는 실행기 화면" width="370"></a></td>
+<td width="50%"><a href="https://github.com/shan1343/herdr-board"><img src="projects/images/herdr-board/board.png" alt="Claude, Codex, agy 에이전트의 상태와 작업 목록을 보여 주는 터미널 현황판" width="370"></a></td>
+</tr>
+<tr>
+<td><sub>G1 휴머노이드가 MuJoCo에서 걷다가 춤으로 넘어가는 <a href="projects/g1-event-runtime.md">G1 행사 실행기</a> 화면</sub></td>
+<td><sub>여러 AI 에이전트가 지금 무엇을 하는지 한 화면에 모아 보는 <a href="https://github.com/shan1343/herdr-board">Herdr Board</a></sub></td>
+</tr>
+</table>
+
 ## 소식
 
 - [2026.11] [스마트폰 휴머노이드 원격조작](https://github.com/sesepark/smartphone-g1-teleop) 논문을 KRoC 2027에 제1저자로 제출
