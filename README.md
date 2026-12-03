@@ -61,7 +61,7 @@
 
 ### 팀 프로젝트
 
-- **[스마트폰 휴머노이드 원격조작](https://github.com/sesepark/smartphone-g1-teleop)** · 2026.11<br>
+- **[스마트폰 휴머노이드 원격조작](https://github.com/sesepark/smartphone-g1-teleop)** · 2026.11 · [연구 기록](projects/smartphone-teleop.md)<br>
   양손에 든 스마트폰과 허리에 찬 스마트폰으로 실제 G1 휴머노이드의 양팔을 움직이는 팀 연구입니다.
   한국로봇종합학술대회(KRoC 2027)에 제1저자로 논문을 제출했습니다.
 - **[Humanoid Challenge · AI Worker](https://github.com/sesepark/ai-worker-humanoid-challenge)** · 2026.05–06 · [개발 기록](projects/robotics-integration.md)<br>
