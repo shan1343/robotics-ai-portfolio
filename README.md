@@ -94,7 +94,7 @@
 
 - **[Herdr Board](https://github.com/shan1343/herdr-board)** · 2026.11 · 여러 기기에서 AI 에이전트를 동시에 돌릴 때 누가 무엇을 하고 있는지 한 화면에 보여 주는 터미널 현황판입니다.
 - **[Academic Loop](code/personal-ai/academic-loop)** · 2026.09–10 · 예습, 복습, 과제, 시험 준비에 직접 쓰는 학업용 스킬 묶음입니다.
-- **[SHAPE × OpenAI 발표 저장소](https://github.com/shan1343/shape-openai-showcase)** · 2026.12 · 제작 중 · SHAPE가 수업 준비와 장비 예약에 AI를 쓴 사례를 모으는 팀 저장소입니다.
+- **[SHAPE × OpenAI 발표 저장소](https://github.com/shan1343/shape-openai-showcase)** · 2026.12 · SHAPE가 수업 준비와 장비 예약에 AI를 쓴 사례를 모으는 팀 저장소입니다.
 
 ## 교육·멘토링
 
