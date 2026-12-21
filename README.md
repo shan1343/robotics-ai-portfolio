@@ -53,8 +53,8 @@
 <td width="70%"><strong><a href="https://github.com/sesepark/ai-worker-humanoid-challenge">Humanoid Challenge</a></strong><br>양팔 로봇 AI Worker로 물체를 집어 옮기는 SHAPE 팀 과제입니다.<br><sub>2026.05–06 · <a href="projects/robotics-integration.md">개발 기록</a></sub></td>
 </tr>
 <tr>
-<td width="30%"><a href="https://github.com/shan1343/shape-so101-robot-learning-course"><img src="projects/images/thumbnails/so101.gif" width="260" alt="SO-101 로봇 학습 실습"></a></td>
-<td width="70%"><strong><a href="https://github.com/shan1343/shape-so101-robot-learning-course">SO-101 로봇 학습 실습</a></strong><br>SO-101 로봇팔을 원격으로 조작하는 실습 장면<br><sub>2026.11 · <a href="projects/files/so101-teleop.mp4">전체 영상 보기</a></sub></td>
+<td width="30%"><a href="https://github.com/shan1343/shape-so101-robot-learning-course"><img src="projects/images/thumbnails/reach-preview.png" width="260" alt="로봇팔 강화학습 실험"></a></td>
+<td width="70%"><strong><a href="https://github.com/shan1343/shape-so101-robot-learning-course">로봇팔 강화학습 실험</a></strong><br>SO-101 로봇팔이 목표점에 닿도록 시뮬레이션에서 강화학습을 시켰습니다.<br><sub>2026.11</sub></td>
 </tr>
 <tr>
 <td width="30%"><a href="projects/idc2023.md"><img src="projects/images/thumbnails/idc.gif" width="260" alt="IDC RoboCon 2023"></a></td>
