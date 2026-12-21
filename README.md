@@ -4,7 +4,7 @@
 로봇 동아리 SHAPE에서 휴머노이드 연구와 로봇 교육을 하고, 행사팀장을 맡고 있습니다.
 코딩 에이전트 여러 개와 함께 일하면서 필요한 도구를 직접 만들어 씁니다.
 
-[GitHub](https://github.com/shan1343) / [활동 기록](experience.md) / [프로젝트 문서](projects)
+[개인 사이트](https://shan1343.github.io) / [GitHub](https://github.com/shan1343) / [활동 기록](experience.md) / [프로젝트 문서](projects)
 
 [![양손과 허리에 스마트폰을 둔 조작자를 따라 실물 G1이 양팔을 벌린 장면](projects/images/smartphone-teleop/real-g1-three-phones.jpg)](https://sesepark.github.io/smartphone-g1-teleop/)
 
