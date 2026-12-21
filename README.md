@@ -43,49 +43,60 @@
 
 ## 로봇 연구·개발
 
-### 팀 프로젝트
-
-- **[스마트폰 휴머노이드 원격조작](https://github.com/sesepark/smartphone-g1-teleop)** · 2026.11 · [연구 기록](projects/smartphone-teleop.md)<br>
-  양손에 든 스마트폰과 허리에 찬 스마트폰으로 실제 G1 휴머노이드의 양팔을 움직이는 팀 연구입니다.
-  한국로봇종합학술대회(KRoC 2027)에 제1저자로 논문을 제출했습니다.
-- **[Humanoid Challenge · AI Worker](https://github.com/sesepark/ai-worker-humanoid-challenge)** · 2026.05–06 · [개발 기록](projects/robotics-integration.md)<br>
-  양팔 로봇 AI Worker로 물체를 집어 옮기는 SHAPE 팀 과제입니다.
-  그리퍼가 쥔 물체와 경로계획기가 기억하는 물체를 맞추는 일을 맡았고, 팀원들과 실물로 파지와 운반을 시험했습니다.
-- **[IDC RoboCon 2023](projects/idc2023.md)** · 2023.08<br>
-  국제 학생 로봇 대회에서 여러 나라 학생이 섞인 Team 10 Gray의 온라인 참가자로 로봇을 조작했습니다.
-  팀의 로봇 설계 구상과 발표자료 제작에도 참여했습니다.
-- **[창의공학설계 RoboCon](projects/robocon.md)** · 2022.11<br>
-  물체를 집어 다른 로봇에 넘겨 옮기는 로봇 두 대를 팀원들과 만들었습니다.
-  바퀴가 단차에 걸리고 팔이 무거운 물체를 못 들 때마다 구조를 바꿔 다시 시험했고, 팀으로 공학상(Engineering Design Award)을 받았습니다.
-
-### 개인 프로젝트
-
-- **[로봇팔 강화학습 실험](https://github.com/shan1343/shape-so101-robot-learning-course)** · 2026.11<br>
-  SO-101 로봇팔이 목표점에 닿도록 시뮬레이션에서 강화학습을 시켰습니다.
-  물리 조건을 바꾼 환경에서도 돌려 보고, 결과를 교육팀 실습 자료로 넘겼습니다.
-- **[G1 행사 실행기](projects/g1-event-runtime.md)** · 2026.10<br>
-  공개된 보행·춤 정책을 골라 실행하고, 멈췄다가 이어 갈 수 있게 묶었습니다.
-  시뮬레이션에서만 돌렸고 10월 29일 행사에서는 쓰지 않았습니다.
-- **[G1 보행 강화학습](projects/g1.md)** · 2026.03–04<br>
-  지지장치에 매단 G1을 직접 조작해 보고, 시뮬레이션에서 걷는 법을 학습시켰습니다.
-  로봇이 발을 이상하게 높이 드는 모습을 보고 보상을 다시 설계했습니다.<br>
-  <img src="projects/images/g1/rl-walk-parallel.gif" alt="Isaac Lab에서 여러 G1이 동시에 걷는 보행 학습 화면" width="360"><br>
-  <sub>4월 Isaac Lab에서 G1 여러 대를 한꺼번에 걷게 한 보행 학습 화면입니다.</sub>
+<table>
+<tr>
+<td width="30%"><a href="https://github.com/sesepark/smartphone-g1-teleop"><img src="projects/images/thumbnails/teleop.gif" width="260" alt="스마트폰 휴머노이드 원격조작"></a></td>
+<td width="70%"><strong><a href="https://github.com/sesepark/smartphone-g1-teleop">스마트폰 휴머노이드 원격조작</a></strong><br>KRoC 2027에 제1저자로 논문을 제출했습니다.<br><sub>2026.11 · <a href="projects/smartphone-teleop.md">연구 기록</a></sub></td>
+</tr>
+<tr>
+<td width="30%"><a href="https://github.com/sesepark/ai-worker-humanoid-challenge"><img src="projects/images/thumbnails/ai-worker.jpg" width="260" alt="Humanoid Challenge"></a></td>
+<td width="70%"><strong><a href="https://github.com/sesepark/ai-worker-humanoid-challenge">Humanoid Challenge</a></strong><br>양팔 로봇 AI Worker로 물체를 집어 옮기는 SHAPE 팀 과제입니다.<br><sub>2026.05–06 · <a href="projects/robotics-integration.md">개발 기록</a></sub></td>
+</tr>
+<tr>
+<td width="30%"><a href="https://github.com/shan1343/shape-so101-robot-learning-course"><img src="projects/images/thumbnails/so101.gif" width="260" alt="SO-101 로봇 학습 실습"></a></td>
+<td width="70%"><strong><a href="https://github.com/shan1343/shape-so101-robot-learning-course">SO-101 로봇 학습 실습</a></strong><br>SO-101 로봇팔을 원격으로 조작하는 실습 장면<br><sub>2026.11 · <a href="projects/files/so101-teleop.mp4">전체 영상 보기</a></sub></td>
+</tr>
+<tr>
+<td width="30%"><a href="projects/idc2023.md"><img src="projects/images/thumbnails/idc.gif" width="260" alt="IDC RoboCon 2023"></a></td>
+<td width="70%"><strong><a href="projects/idc2023.md">IDC RoboCon 2023</a></strong><br>국제 팀에 온라인으로 참가<br><sub>2023.08</sub></td>
+</tr>
+<tr>
+<td width="30%"><a href="projects/robocon.md"><img src="projects/images/thumbnails/robocon.jpg" width="260" alt="창의공학설계 RoboCon"></a></td>
+<td width="70%"><strong><a href="projects/robocon.md">창의공학설계 RoboCon</a></strong><br>물체를 집어 다른 로봇에 넘겨 옮기는 로봇 두 대를 팀원들과 만들었습니다.<br><sub>2022.11</sub></td>
+</tr>
+<tr>
+<td width="30%"><a href="projects/g1.md"><img src="projects/images/thumbnails/g1.gif" width="260" alt="G1 보행 강화학습"></a></td>
+<td width="70%"><strong><a href="projects/g1.md">G1 보행 강화학습</a></strong><br>로봇이 발을 이상하게 높이 드는 모습을 보고 보상을 다시 설계했습니다.<br><sub>2026.03–04</sub></td>
+</tr>
+<tr>
+<td width="30%"><a href="projects/g1-event-runtime.md"><img src="projects/images/thumbnails/runtime.gif" width="260" alt="G1 행사 실행기"></a></td>
+<td width="70%"><strong><a href="projects/g1-event-runtime.md">G1 행사 실행기</a></strong><br>시뮬레이션에서만 돌렸고 10월 29일 행사에서는 쓰지 않았습니다.<br><sub>2026.10</sub></td>
+</tr>
+</table>
 
 로봇 작업에는 Isaac Lab, RSL-RL, MuJoCo, ROS 2, MoveIt 2, LeRobot, Python을 써 왔습니다.
 
 ## AI 에이전트와 도구
 
+<table>
+<tr>
+<td width="30%"><a href="https://github.com/shan1343/agent-workroom"><img src="projects/images/thumbnails/agent-workroom.gif" width="260" alt="Agent Workroom"></a></td>
+<td width="70%"><strong><a href="https://github.com/shan1343/agent-workroom">Agent Workroom</a></strong><br>Claude, Codex, Gemini가 같은 작업 규칙을 읽고 카드 한 장씩 나눠 맡습니다.<br><sub>2026.12</sub></td>
+</tr>
+<tr>
+<td width="30%"><a href="https://github.com/shan1343/herdr-board"><img src="projects/images/thumbnails/herdr-board.gif" width="260" alt="Herdr Board"></a></td>
+<td width="70%"><strong><a href="https://github.com/shan1343/herdr-board">Herdr Board</a></strong><br>AI 에이전트 현황판<br><sub>2026.11</sub></td>
+</tr>
+<tr>
+<td width="30%"><a href="https://github.com/shan1343/skills"><img src="projects/images/thumbnails/skills.gif" width="260" alt="Academic Loop"></a></td>
+<td width="70%"><strong><a href="https://github.com/shan1343/skills">Academic Loop</a></strong><br>예습, 복습, 과제, 시험 준비에 쓰는 한국어 스킬을 Academic Loop로 묶었습니다.<br><sub>2026.09–10</sub></td>
+</tr>
+</table>
+
 - **[SHAPE × OpenAI 쇼케이스 발표](https://shan1343.github.io/shape-openai-showcase/talk/)** · 2026.12 · [저장소](https://github.com/shan1343/shape-openai-showcase)<br>
   SHAPE가 한 학기 동안 Codex와 함께한 웹 개발, 교육, 대회, G1 연구를 서울대 OpenAI Student Collective Final Showcase(2026.12.22)에서 발표합니다.
-- **[Agent Workroom](https://github.com/shan1343/agent-workroom)** · 2026.12<br>
-  Claude, Codex, Gemini가 같은 작업 규칙을 읽고 카드 한 장씩 나눠 맡습니다.
-- **[Herdr Board](https://github.com/shan1343/herdr-board)** · 2026.11<br>
-  Claude Code, Codex, Antigravity를 여러 기기에서 함께 돌릴 때 각 에이전트가 무슨 일을 하는지 터미널 한 화면에 보여 줍니다.
 - **[AX인재전쟁 온라인 · 계약 검토 앱](projects/ax-hackathon.md)** · 2026.11 · 개인 참가<br>
   삼일PwC가 낸 과제로 계약 검토 앱을 만들었습니다. 미갱신 통보를 보내고 계약팀과 재무팀에 남은 일을 넘기는 과정을 영상으로 볼 수 있습니다.
-- **[Codex와 Claude Code용 스킬 모음](https://github.com/shan1343/skills)** · 2026.09–10<br>
-  예습, 복습, 과제, 시험 준비에 쓰는 한국어 스킬을 Academic Loop로 묶었습니다.
 
 ## 교육·멘토링
 
