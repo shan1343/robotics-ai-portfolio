@@ -91,20 +91,25 @@
 <td width="30%"><a href="https://github.com/shan1343/skills"><img src="projects/images/thumbnails/skills.gif" width="260" alt="Academic Loop"></a></td>
 <td width="70%"><strong><a href="https://github.com/shan1343/skills">Academic Loop</a></strong><br>예습, 복습, 과제, 시험 준비에 쓰는 한국어 스킬을 Academic Loop로 묶었습니다.<br><sub>2026.09–10</sub></td>
 </tr>
+<tr>
+<td width="30%"><a href="https://shan1343.github.io/shape-openai-showcase/talk/"><img src="projects/images/thumbnails/showcase.png" width="260" alt="SHAPE × OpenAI 쇼케이스 발표"></a></td>
+<td width="70%"><strong><a href="https://shan1343.github.io/shape-openai-showcase/talk/">SHAPE × OpenAI 쇼케이스 발표</a></strong><br>SHAPE가 한 학기 동안 Codex와 함께한 웹 개발, 교육, 대회, G1 연구를 서울대 OpenAI Student Collective Final Showcase(2026.12.22)에서 발표합니다.<br><sub>2026.12 · <a href="https://github.com/shan1343/shape-openai-showcase">저장소</a></sub></td>
+</tr>
+<tr>
+<td width="30%"><a href="projects/ax-hackathon.md"><img src="projects/images/thumbnails/ax-contract.png" width="260" alt="AX인재전쟁 온라인 · 계약 검토 앱"></a></td>
+<td width="70%"><strong><a href="projects/ax-hackathon.md">AX인재전쟁 온라인 · 계약 검토 앱</a></strong><br>삼일PwC가 낸 과제로 계약 검토 앱을 만들었습니다. 미갱신 통보를 보내고 계약팀과 재무팀에 남은 일을 넘기는 과정을 영상으로 볼 수 있습니다.<br><sub>2026.11 · 개인 참가</sub></td>
+</tr>
 </table>
-
-- **[SHAPE × OpenAI 쇼케이스 발표](https://shan1343.github.io/shape-openai-showcase/talk/)** · 2026.12 · [저장소](https://github.com/shan1343/shape-openai-showcase)<br>
-  SHAPE가 한 학기 동안 Codex와 함께한 웹 개발, 교육, 대회, G1 연구를 서울대 OpenAI Student Collective Final Showcase(2026.12.22)에서 발표합니다.
-- **[AX인재전쟁 온라인 · 계약 검토 앱](projects/ax-hackathon.md)** · 2026.11 · 개인 참가<br>
-  삼일PwC가 낸 과제로 계약 검토 앱을 만들었습니다. 미갱신 통보를 보내고 계약팀과 재무팀에 남은 일을 넘기는 과정을 영상으로 볼 수 있습니다.
 
 ## 교육·멘토링
 
-- **[SHAPE 교육팀 실습 조교](https://github.com/shan1343/shape-so101-robot-learning-course)** · 2026.07–현재 · [장비 준비 기록](projects/so101.md)<br>
-  신입 부원 Physical AI 과정에서 강화학습 실습을 주로 맡고, 모방학습 실습도 함께 진행합니다.
-  교육생들은 시뮬레이션에서 학습시킨 동작을 실제 로봇팔에서 돌려 보고, 사람이 조종한 시범을 모아 로봇이 따라 하게 만듭니다.<br>
-  <a href="projects/files/so101-teleop.mp4"><img src="projects/images/so101-teleop.gif" width="220" alt="SO-101 로봇팔을 원격으로 조작하는 실습 장면"></a><br>
-  [전체 영상 보기](projects/files/so101-teleop.mp4)
+<table>
+<tr>
+<td width="30%"><a href="projects/files/so101-teleop.mp4"><img src="projects/images/thumbnails/so101.gif" width="260" alt="SO-101 로봇팔을 원격으로 조작하는 실습 장면"></a></td>
+<td width="70%"><strong><a href="https://github.com/shan1343/shape-so101-robot-learning-course">SHAPE 교육팀 실습 조교</a></strong><br>신입 부원 Physical AI 과정에서 강화학습 실습을 주로 맡고, 모방학습 실습도 함께 진행합니다. 교육생들은 시뮬레이션에서 학습시킨 동작을 실제 로봇팔에서 돌려 보고, 사람이 조종한 시범을 모아 로봇이 따라 하게 만듭니다.<br><sub>2026.07–현재 · <a href="projects/so101.md">장비 준비 기록</a> · <a href="projects/files/so101-teleop.mp4">전체 영상 보기</a></sub></td>
+</tr>
+</table>
+
 - **SAM 멘토링 · 지역아동센터** · 2022.12–2023.02<br>
   지역아동센터 중학생들과 유리수부터 일차함수까지 수학을 함께 공부했습니다.
   수학을 어려워하는 학생과 한 문제를 끝까지 같이 풀어 보는 데 시간을 많이 썼습니다.
@@ -119,11 +124,14 @@
 ## 경력
 
 - **웨이비나 · 인턴** · 2026.10–현재
-- **SHAPE 행사팀장** · 2026.09–현재<br>
-  K1, AI Worker, G1 로봇의 행사 시연과 오프라인 테스트 지원을 총괄하고, 기술팀과 함께 준비합니다.
-  서울대 개교 80주년 발전재단 행사에서는 로봇 시연의 동선을 짜고 리허설을 진행했고, 휴머노이드 센터 개소식 준비도 맡고 있습니다.<br>
-  <a href="projects/files/g1-opening-202612.mp4"><img src="projects/images/g1-opening-202612.gif" width="220" alt="12월 휴머노이드 센터 개소식 준비 중 G1이 팔과 다리를 움직이는 모습"></a><br>
-  [전체 영상 보기](projects/files/g1-opening-202612.mp4)
+
+<table>
+<tr>
+<td width="30%"><a href="projects/files/g1-opening-202612.mp4"><img src="projects/images/thumbnails/g1-opening.gif" width="260" alt="12월 휴머노이드 센터 개소식 준비 중 G1이 팔과 다리를 움직이는 모습"></a></td>
+<td width="70%"><strong>SHAPE 행사팀장</strong><br>K1, AI Worker, G1 로봇의 행사 시연과 오프라인 테스트 지원을 총괄하고, 기술팀과 함께 준비합니다. 서울대 개교 80주년 발전재단 행사에서는 로봇 시연의 동선을 짜고 리허설을 진행했고, 휴머노이드 센터 개소식 준비도 맡고 있습니다.<br><sub>2026.09–현재 · <a href="projects/files/g1-opening-202612.mp4">전체 영상 보기</a></sub></td>
+</tr>
+</table>
+
 - **공군 복무** · 2024.04–2026.01<br>
   복무하는 동안 원격수업으로 학업을 이어 갔습니다.
 
